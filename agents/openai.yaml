@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品初期设计"
+  short_description: "从一个真实使用场景推导首版范围、业务规则、系统边界与验收样例"
+  default_prompt: "用 $early-product-design 帮我梳理这个产品想法，选出最值得验证的场景，并设计第一版。"
